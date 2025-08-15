@@ -1,5 +1,8 @@
 {
   "firebase": {
-    "projectId": "smart-community-tasks"
+    "projectId": "smart-community-tasks",
+    "server": {
+      "uses": "firebase"
+    }
   }
 }
